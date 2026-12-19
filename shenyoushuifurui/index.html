@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绅游说福瑞娘_福瑞娘绅游观察_福瑞娘文化社区_绅游说福瑞娘</title>
+<meta name="description" content="绅游说福瑞娘是专注福瑞娘文化观察与绅游交流的社区，提供福瑞娘角色设定解析、同人创作指南、圈层礼仪与活动资讯，欢迎加入绅游说福瑞娘。">
+<meta name="keywords" content="绅游说福瑞娘,福瑞娘,福瑞娘文化,福瑞娘社区,绅游,福瑞娘同人">
+<link rel="canonical" href="https://www.shenyoushuofuruiniang.example/">
+<meta property="og:title" content="绅游说福瑞娘_福瑞娘统游观察_福瑞娘文化社区">
+<meta property="og:description" content="绅游说福瑞娘，记录福瑞娘文化的绅游笔记，分享角色设定、同人创作与线下活动。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "绅游说福瑞娘",
+  "url": "https://www.shenyoushuofuruiniang.example/",
+  "description": "绅游说福瑞娘是专注福瑞娘文化观察与同人交流的品牌社区，提供角色设定解析、创作指南与线下活动资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "绅游说福瑞娘",
+    "logo": "https://www.shenyoushuofuruiniang.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6f42c1;
+  --brand-dark:#4a2a8a;
+  --brand-soft:#efe8fb;
+  --accent:#22b8a0;
+  --accent-dark:#148a77;
+  --ink:#1d1b2a;
+  --ink-soft:#4e4a63;
+  --line:#ddd8ee;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(74,42,138,.10);
+  --shadow-hover:0 14px 38px rgba(74,42,138,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:0}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.65rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo-dot{
+  width:.75rem;height:.75rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;justify-content:center;
+  width:2.7rem;height:2.7rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;color:var(--brand-dark);
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:currentColor;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:1.15rem;height:2px;background:currentColor;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.site-nav ul{
+  list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s,transform .2s;
+}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .45rem;
+  background:#fff;margin-left:auto;min-width:11rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;outline:none;
+  padding:.25rem .2rem;width:100%;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  font:inherit;font-size:.82rem;padding:.28rem .8rem;cursor:pointer;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(120deg,rgba(74,42,138,.92),rgba(34,184,160,.78)),
+    url("https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2.4rem,6vw,5.2rem) 1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.28;margin:0 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero p{max-width:44ch;color:#f2eeff;margin:0 0 1.4rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.5);border-radius:999px;
+  padding:.2rem .8rem;font-size:.82rem;background:rgba(255,255,255,.12);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.86rem;color:#ece6ff;margin-top:.6rem}
+
+/* ===== layout ===== */
+.section{padding:clamp(2.2rem,5vw,4rem) 1rem}
+.wrap{max-width:1200px;margin:0 auto}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,2rem);margin:0 0 .5rem;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.section-head h2::after{
+  content:"";display:block;width:3.2rem;height:4px;border-radius:2px;margin-top:.6rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.section-head p{color:var(--ink-soft);max-width:70ch;margin:0}
+.alt{background:#fff}
+.alt .section-head h2{color:var(--ink)}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9b8f2}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,27,42,.78);
+  color:#fff;font-size:.75rem;padding:.18rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--ink);line-height:1.5}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-actions{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.7rem;
+  align-items:center;
+}
+.chip-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .8rem;font:inherit;font-size:.82rem;
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.chip-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#c9b8f2}
+.chip-btn:active{transform:scale(.96)}
+.chip-btn.is-liked{background:#ffe9f0;border-color:#f0a2bd;color:#b3205a}
+.chip-btn.is-saved{background:#e6f8f3;border-color:#8dd9c8;color:var(--accent-dark)}
+
+/* filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font:inherit;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:#c9b8f2;color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* article list */
+.article-list{display:grid;gap:1.2rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.article h3{margin:0 0 .5rem;font-size:1.12rem;line-height:1.5}
+.article h3 a{color:var(--ink)}
+.article h3 a:hover{color:var(--brand-dark)}
+.article p{margin:0 0 .7rem;color:var(--ink-soft);font-size:.94rem}
+.meta{font-size:.8rem;color:#7a7590;display:flex;flex-wrap:wrap;gap:.6rem}
+.tag{
+  display:inline-block;font-size:.78rem;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:6px;padding:.1rem .55rem;margin-right:.35rem;
+}
+.article-tools{display:flex;flex-direction:column;gap:.5rem;align-items:flex-end}
+
+/* about / two col */
+.two-col{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.two-col figure{margin:0}
+.two-col figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.two-col figcaption{font-size:.84rem;color:var(--ink-soft);margin-top:.6rem}
+.timeline{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
+.timeline li{
+  position:relative;padding-left:1.4rem;color:var(--ink-soft);font-size:.94rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;
+  border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px rgba(34,184,160,.16);
+}
+.timeline strong{color:var(--ink)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;box-shadow:var(--shadow);
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#c9b8f2}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--accent-dark);transition:transform .2s;flex:0 0 auto;
+}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+
+/* search result area */
+.search-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-panel h3{margin:0 0 .8rem;font-size:1.05rem;color:var(--brand-dark)}
+.search-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.search-form input{
+  flex:1 1 14rem;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.95rem;background:#fbfaff;color:var(--ink);
+}
+.search-form input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-highlight{background:#fff2b8;padding:0 .15rem;border-radius:3px}
+
+/* join / cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),#7b52c9 55%,var(--accent-dark));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.9rem)}
+.cta p{color:#ece6ff;margin:0 0 1.2rem}
+.cta-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.92rem;color:#f2eeff}
+.cta-list li{display:flex;gap:.5rem;align-items:flex-start}
+.cta-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* footer */
+.site-footer{background:#221a3a;color:#cfc7e6;padding:2.4rem 1rem 1.4rem;margin-top:2rem}
+.footer-grid{
+  max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b9b0d6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#dcd4f5}
+.copyright{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;color:#a39ac4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:rgba(29,27,42,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(29,27,42,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:transparent;
+  font-size:1.4rem;line-height:1;color:#8b86a3;cursor:pointer;border-radius:8px;
+}
+.modal-close:hover{color:var(--brand-dark)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:26rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .search-box{order:3;width:100%;margin-left:0}
+  .header-inner{flex-wrap:wrap;gap:.6rem}
+  .site-nav{
+    order:4;width:100%;max-height:0;overflow:hidden;
+    transition:max-height .32s ease;
+  }
+  .site-nav.open{max-height:26rem}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.3rem 0}
+  .site-nav a{padding:.6rem .8rem}
+  .g3,.g2,.two-col,.footer-grid{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article-tools{flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="绅游说福瑞娘 首页">
+      <span class="logo-dot" aria-hidden="true"></span>绅游说福瑞娘
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" data-nav>关于社区</a></li>
+        <li><a href="#characters" data-nav>角色图鉴</a></li>
+        <li><a href="#stories" data-nav>绅游笔记</a></li>
+        <li><a href="#guide" data-nav>入坑指南</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+        <li><a href="#join" data-nav>加入我们</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" role="search" id="searchForm" aria-label="站内搜索">
+      <input type="search" id="siteSearch" name="q" placeholder="搜索福瑞娘设定 / 笔记" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top" tabindex="-1"></a>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">绅游说福瑞娘：把福瑞娘文化的细节，讲给认真的人听</h1>
+        <p>“绅游说福瑞娘”是一个以福瑞娘为观察对象的小型文化社区。我们记录福瑞娘角色设定的来龙去脉，梳理福瑞娘同人创作的表达方式，也讨论绅游之间的相处分寸。这里没有嘈杂的排名，只有耐心整理过的笔记与可以带走的经验。</p>
+        <div class="hero-tags">
+          <span>福瑞娘角色设定</span>
+          <span>福瑞娘同人创作</span>
+          <span>绅游交流</span>
+          <span>福瑞娘线下活动</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">浏览福瑞娘角色图鉴</a>
+          <a class="btn btn-ghost" href="#stories">阅读绅游笔记</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=900&q=80" alt="福瑞娘文化社区成员在一起讨论角色设定的场景" loading="lazy" width="900" height="675">
+        <figcaption>每周一次的设定共创会：从耳朵的弧线到性格的转折，逐条确认。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT + stats -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于绅游说福瑞娘</h2>
+        <p>我们相信，福瑞娘的魅力落在细节里：一个角色的轮廓、一段被反复修改的设定、一次礼貌而克制的交流。绅游说福瑞娘希望把这些被忽略的部分保留下来，整理成可以反复查阅的文本与图像资料。</p>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <p>绅游说福瑞娘始于一次深夜的聊天。几位长期关注福瑞娘文化的创作者发现，大家各自积累了大量的设定稿、活动照片与交流记录，却散落在不同的即时通讯群组里，新来的人很难找到入口。于是我们决定做一个稳定的整理场所：把福瑞娘的角色档案按系列归档，把绅游笔记按主题汇编，把活动信息按时间列出。</p>
+          <p>我们更愿意把这里定义为“福瑞娘文化的整理者和记录者”，而不是擂台。来到绅游说福瑞娘的每个人，都会先读一份《绅游公约》：不催促、不越界、不擅自使用他人的设定。认真与体面，是社区最基础的门槛，也是我们最看重的部分。</p>
+          <ul class="timeline">
+            <li><strong>2019 年</strong>：几位创作者以笔谈形式整理第一批福瑞娘设定档案，社区雏形成立。</li>
+            <li><strong>2021 年</strong>：开设绅游笔记栏目，累计整理超过三百篇角色解析与创作手记。</li>
+            <li><strong>2023 年</strong>：建立福瑞娘线下活动联络机制，支持小型聚会与共同创作。</li>
+            <li><strong>2026 年</strong>：上线公开的角色图鉴与入坑指南，向新朋友开放浏览入口。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="福瑞娘文化社群的创作者在灯下整理设定手稿" loading="lazy" width="900" height="675">
+          <figcaption>福瑞娘设定档案的整理工作：手稿、批注与交接记录。</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="社区数据概览">
+        <div class="stat"><b>320+</b><span>福瑞娘角色档案</span></div>
+        <div class="stat"><b>1,860</b><span>篇绅游笔记</span></div>
+        <div class="stat"><b>48</b><span>场线下交流活动</span></div>
+        <div class="stat"><b>7 年</b><span>持续记录与整理</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS with filter -->
+  <section class="section alt" id="characters" aria-labelledby="charTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="charTitle">福瑞娘角色图鉴</h2>
+        <p>下面这些角色档案来自绅游说福瑞娘的年度整理计划。每一个轮廓、材质与性格标签，都经过了创作者本人的确认。你可以按主题筛选，也可以使用顶部搜索框直接查找。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="按主题筛选角色">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部角色</button>
+        <button class="filter-btn" data-filter="urban" aria-pressed="false">城市漫游系</button>
+        <button class="filter-btn" data-filter="forest" aria-pressed="false">森林静默系</button>
+        <button class="filter-btn" data-filter="stage" aria-pressed="false">舞台表演系</button>
+        <button class="filter-btn" data-filter="daily" aria-pressed="false">日常陪伴系</button>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+
+        <article class="card" data-cat="urban" data-keywords="铃樱 城市 漫游 耳机 轻轨">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1596510914965-9a3d28f4d6c7?auto=format&fit=crop&w=800&q=80" alt="福瑞娘角色铃樱在轻轨站台旁侧身站立，耳朵轮廓清晰" loading="lazy" width="800" height="500">
+            <span class="badge">城市漫游系</span>
+          </div>
+          <div class="card-body">
+            <h3>铃樱 · 三号线上的聆听者</h3>
+            <p>轮廓以收拢的耳形与灰白尾尖为记，设定中常年戴着一副旧式耳机。创作者说，她想让铃樱成为一个“能记住整座城市声音”的福瑞娘角色，因此图鉴中保留了三条线路上不同站台的声音采样小记。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-likes="128" aria-label="点赞铃樱角色档案">♡ <span>128</span></button>
+              <button class="chip-btn save-btn" aria-label="收藏铃樱角色档案">☆ 收藏</button>
+              <button class="chip-btn copy-btn" data-copy="绅游说福瑞娘 · 铃樱角色档案：三号线上的聆听者">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="forest" data-keywords="苔烟 森林 静默 苔藓 雾">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="福瑞娘角色苔烟相关的森林雾气质感场景" loading="lazy" width="800" height="500">
+            <span class="badge">森林静默系</span>
+          </div>
+          <div class="card-body">
+            <h3>苔烟 · 晨雾里的慢行者</h3>
+            <p>配色取自湿度很高的苔藓，饱和度被压得很低。她在绅游笔记里几乎没有对白，靠肢体与呼吸节奏推进情节。创作者在访谈中强调，苔烟的静默并非冷漠，而是一种把注意力交给对方的交流方式。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-likes="94" aria-label="点赞苔烟角色档案">♡ <span>94</span></button>
+              <button class="chip-btn save-btn" aria-label="收藏苔烟角色档案">☆ 收藏</button>
+              <button class="chip-btn copy-btn" data-copy="绅游说福瑞娘 · 苔烟角色档案：晨雾里的慢行者">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stage" data-keywords="焰丸 舞台 表演 鼓点 灯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="福瑞娘角色焰丸在舞台灯光下的演绎氛围图" loading="lazy" width="800" height="500">
+            <span class="badge">舞台表演系</span>
+          </div>
+          <div class="card-body">
+            <h3>焰丸 · 把节拍写在尾巴上</h3>
+            <p>为舞台表演而生的福瑞娘角色，动作设计中加入了大量短促的停顿与回弹。焰丸的设定稿旁总有一行小字：节拍是她的第二语言。她在绅游说福瑞娘的年中汇演里完成了首次完整编舞，观众席为此讨论了很久。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-likes="176" aria-label="点赞焰丸角色档案">♡ <span>176</span></button>
+              <button class="chip-btn save-btn" aria-label="收藏焰丸角色档案">☆ 收藏</button>
+              <button class="chip-btn copy-btn" data-copy="绅游说福瑞娘 · 焰丸角色档案：把节拍写在尾巴上">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-keywords="小末 日常 陪伴 咖啡 书架">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="福瑞娘角色小末相关的安静室内日常氛围" loading="lazy" width="800" height="500">
+            <span class="badge">日常陪伴系</span>
+          </div>
+          <div class="card-body">
+            <h3>小末 · 书架第三层的常驻者</h3>
+            <p>小末是社区里被引用最频繁的日常系福瑞娘角色。她的设定很简单：喜欢在下午三点之后翻同一本书，页脚有铅笔划过的痕迹。创作者刻意保留了她不完美的配色，让角色更接近生活中真实的陪伴感。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-likes="143" aria-label="点赞小末角色档案">♡ <span>143</span></button>
+              <button class="chip-btn save-btn" aria-label="收藏小末角色档案">☆ 收藏</button>
+              <button class="chip-btn copy-btn" data-copy="绅游说福瑞娘 · 小末角色档案：书架第三层的常驻者">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="urban" data-keywords="青路 夜市 霓虹 街头 节奏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="福瑞娘角色青路所在的夜市霓虹街头氛围" loading="lazy" width="800" height="500">
+            <span class="badge">城市漫游系</span>
+          </div>
+          <div class="card-body">
+            <h3>青路 · 夜市拐角的节拍感</h3>
+            <p>青路的设定围绕一段夜市记忆展开：灯箱、蒸汽、油纸袋的摩擦声。她的动作线偏向轻快的不对称，尾巴经常被画成情绪指示器。绅游说福瑞娘曾在城市主题共稿中，用三张不同视角的图说明她的动线设计。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-likes="112" aria-label="点赞青路角色档案">♡ <span>112</span></button>
+              <button class="chip-btn save-btn" aria-label="收藏青路角色档案">☆ 收藏</button>
+              <button class="chip-btn copy-btn" data-copy="绅游说福瑞娘 · 青路角色档案：夜市拐角的节拍感">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-keywords="澄夏 日常 手账 窗边 季节">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80" alt="福瑞娘角色澄夏相关的窗边与手账日常场景" loading="lazy" width="800" height="500">
+            <span class="badge">日常陪伴系</span>
+          </div>
+          <div class="card-body">
+            <h3>澄夏 · 把季节贴进手账</h3>
+            <p>澄夏的档案里附有一整年的季节色卡，春夏偏浅、秋冬偏暖。她是第一批被写入绅游说福瑞娘“长期系列”的福瑞娘角色，社区每季度为她更新一次手账页，记录这只角色在不同时间里的细微变化。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-likes="108" aria-label="点赞澄夏角色档案">♡ <span>108</span></button>
+              <button class="chip-btn save-btn" aria-label="收藏澄夏角色档案">☆ 收藏</button>
+              <button class="chip-btn copy-btn" data-copy="绅游说福瑞娘 · 澄夏角色档案：把季节贴进手账">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的福瑞娘角色。换个关键词试试，或查看全部角色。</p>
+    </div>
+  </section>
+
+  <!-- STORIES / articles + search panel -->
+  <section class="section" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="storiesTitle">绅游笔记：值得慢读的记录</h2>
+        <p>这些笔记来自创作者与记录者的第一手经验。它们讲福瑞娘角色的来处、绅游交流的分寸，以及一场小型活动如何在细节上被照顾好。</p>
+      </div>
+
+      <div class="search-panel">
+        <h3>按关键词查找笔记</h3>
+        <form class="search-form" id="noteSearchForm">
+          <input type="search" id="noteSearch" placeholder="例如：设定、礼仪、共创、活动" aria-label="输入关键词筛选笔记">
+          <button class="btn btn-primary" type="submit">筛选笔记</button>
+          <button class="chip-btn" type="button" id="noteReset">重置</button>
+        </form>
+        <p id="noteCount" style="margin:.8rem 0 0;font-size:.88rem;color:var(--ink-soft)">当前显示全部 6 篇笔记。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+
+        <article class="article" data-keywords="设定 角色 档案 方法">
+          <div>
+            <h3><a href="#stories">福瑞娘角色设定：先写反对项，再写性格标签</a></h3>
+            <p>很多新创作者会先在文档里堆满正向词：温柔、活泼、可靠。但绅游说福瑞娘整理的档案经验表明，先写清楚“这个福瑞娘角色不会做什么”，反而能更快地让形象立起来。本文拆解了二十份角色档案的共同结构，给出一个可复用的填写顺序：反对项、关系项、日常细节、视觉记号。</p>
+            <div class="meta">
+              <span class="tag">角色设定</span><span class="tag">创作方法</span>
+              <span>2026-11-18</span><span>阅读 12 分钟</span>
+            </div>
+          </div>
+          <div class="article-tools">
+            <button class="chip-btn like-btn" data-likes="86" aria-label="点赞文章">♡ <span>86</span></button>
+            <button class="chip-btn save-btn" aria-label="收藏文章">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="礼仪 交流 绅游 边界">
+          <div>
+            <h3><a href="#stories">绅游交流的分寸感：三句可以不说的话</a></h3>
+            <p>绅游之间最容易产生摩擦的，往往不是技术问题，而是越界的表达。我们整理了社区里被反复提到的三类对话：替对方定义角色、在未经确认时引用设定、把创作讨论变成评价。对应的替代说法也被记录在文中，供新加入绅游说福瑞娘的朋友对照使用。</p>
+            <div class="meta">
+              <span class="tag">绅游交流</span><span class="tag">社区礼仪</span>
+              <span>2026-11-06</span><span>阅读 9 分钟</span>
+            </div>
+          </div>
+          <div class="article-tools">
+            <button class="chip-btn like-btn" data-likes="71" aria-label="点赞文章">♡ <span>71</span></button>
+            <button class="chip-btn save-btn" aria-label="收藏文章">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="共创 分工 流程 合作">
+          <div>
+            <h3><a href="#stories">一场福瑞娘共创活动是怎样排期的</a></h3>
+            <p>从主题确认到最终展示，一场小型福瑞娘共创活动大约需要四周。第一周确定边界与素材授权，第二周合并草稿并锁定视觉记号，第三周完成细节与动线，第四周留出修正时间。文章附上了绅游说福瑞娘使用的排期表模板，说明每个节点需要谁签字确认。</p>
+            <div class="meta">
+              <span class="tag">共创流程</span><span class="tag">活动组织</span>
+              <span>2026-10-24</span><span>阅读 11 分钟</span>
+            </div>
+          </div>
+          <div class="article-tools">
+            <button class="chip-btn like-btn" data-likes="64" aria-label="点赞文章">♡ <span>64</span></button>
+            <button class="chip-btn save-btn" aria-label="收藏文章">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="活动 线下 场地 沟通">
+          <div>
+            <h3><a href="#stories">线下小型聚会的场地选择清单</a></h3>
+            <p>福瑞娘线下活动不必追求大场地。我们统计了 48 场活动后，把关键因素排成了清单：安静度、椅子间距、可调整的灯光、允许拍摄的区域边界、退场动线。清单的每一条都附有具体案例，方便组织和参与者提前沟通。</p>
+            <div class="meta">
+              <span class="tag">线下活动</span><span class="tag">场地经验</span>
+              <span>2026-10-09</span><span>阅读 8 分钟</span>
+            </div>
+          </div>
+          <div class="article-tools">
+            <button class="chip-btn like-btn" data-likes="58" aria-label="点赞文章">♡ <span>58</span></button>
+            <button class="chip-btn save-btn" aria-label="收藏文章">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="图像 版权 授权 引用">
+          <div>
+            <h3><a href="#stories">福瑞娘图像引用：标注与授权的实际操作</a></h3>
+            <p>引用他人的福瑞娘设定图或同人作品时，最稳妥的流程是：先在评论区询问用途，再取得明确的文字许可，最后在成品中标注创作者与来源链接。本文用三个真实案例说明哪些表达容易引起争议，以及如何补上授权记录，避免事后补救。</p>
+            <div class="meta">
+              <span class="tag">图像版权</span><span class="tag">创作伦理</span>
+              <span>2026-09-27</span><span>阅读 10 分钟</span>
+            </div>
+          </div>
+          <div class="article-tools">
+            <button class="chip-btn like-btn" data-likes="52" aria-label="点赞文章">♡ <span>52</span></button>
+            <button class="chip-btn save-btn" aria-label="收藏文章">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="新人 入门 阅读 指南">
+          <div>
+            <h3><a href="#stories">给刚接触福瑞娘文化的朋友：第一周怎么读</a></h3>
+            <p>刚进入绅游说福瑞娘的新朋友，常被大量档案与笔记淹没。我们建议第一周只做三件事：读完绅游公约、挑三个不同风格的角色档案对照阅读、在任意一篇笔记下留一条具体的问题。把注意力放在理解差异，而不是急着发表看法。</p>
+            <div class="meta">
+              <span class="tag">新手指南</span><span class="tag">阅读建议</span>
+              <span>2026-09-12</span><span>阅读 7 分钟</span>
+            </div>
+          </div>
+          <div class="article-tools">
+            <button class="chip-btn like-btn" data-likes="90" aria-label="点赞文章">♡ <span>90</span></button>
+            <button class="chip-btn save-btn" aria-label="收藏文章">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="articleEmpty">没有匹配的笔记，试试“设定”“礼仪”“活动”这类关键词。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">福瑞娘文化入坑指南</h2>
+        <p>如果你刚接触福瑞娘文化，不必急着分辨全部流派。先理解三件事：这个领域的表达重心在哪里、哪些行为是被期待的、以及如何找到志同道合的绅游。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=80" alt="翻开的手账与笔记，象征福瑞娘文化入门阅读" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>第一步：理解表达重心</h3>
+            <p>福瑞娘文化重视角色轮廓与情绪细节，而不是单纯的“好看”。观察一个角色时，可以留意耳朵角度、尾巴走向、站姿重心，这些部位往往承载了创作者最多的意图。读得多了，你会自然分辨出不同风格之间的差别。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="几位创作者围坐讨论，象征绅游之间的礼貌交流" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>第二步：学会礼貌提问</h3>
+            <p>提问时把背景说清楚，比直接要结论更有帮助。例如：“我想知道这个福瑞娘角色的尾巴配色是否有出处，我想在自己的设定里做相近处理”，比“这个怎么画”更容易得到回应。绅游之间最珍贵的是耐心，而耐心来自明确的交流。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="社区成员共同参与福瑞娘文化活动的场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>第三步：找到合适的绅游圈</h3>
+            <p>不是每个圈子都适合每个人。观察一个绅游圈是否适合自己，可以看两件事：讨论是否允许不同意见，以及新人问题是否被认真回答。绅游说福瑞娘鼓励新朋友先潜水观察一段时间，再决定是否参与共创。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="two-col" style="margin-top:2.2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80" alt="创作者在书桌前整理福瑞娘角色设定文档" loading="lazy" width="900" height="675">
+          <figcaption>设定文档不只是记录，也是一次对自己想法的复核。</figcaption>
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-dark);margin-top:0">写在指南之后</h3>
+          <p>福瑞娘文化的入口很窄，但里面很宽。有人从绘画进入，有人从设定文字进入，也有人只是因为一次线下活动里被认真对待，就一直留了下来。绅游说福瑞娘想做的，是把这些不同的入口连起来，让后来的人在寻找时不必再摸索太久。</p>
+          <p>我们不鼓励用“圈内资深”来区分彼此。资历只说明待得久，不说明理解得深。真正重要的，是愿意在每一次交流里给对方留出空间，也愿意把不确定的地方坦白说出来。</p>
+          <div class="hero-actions" style="margin-top:1rem">
+            <button class="btn btn-primary" id="guideCta" type="button" style="background:var(--brand);color:#fff">查看投稿方式</button>
+            <a class="btn btn-ghost" href="#faq" style="color:var(--brand-dark);border-color:var(--line)">先看常见问题</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于参与绅游说福瑞娘社区、阅读角色档案与提交共创作品，最常被问到的几个问题都在这里。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>绅游说福瑞娘是做什么的？</summary>
+          <p>绅游说福瑞娘是一个记录与整理福瑞娘文化的社区。我们归档角色设定、汇编绅游笔记、协调小型线下活动，让相关内容可以被长期检索与引用。社区不以排名或热度为核心，更看重内容的准确与可读。</p>
+        </details>
+        <details>
+          <summary>完全不了解福瑞娘文化也能加入吗？</summary>
+          <p>可以。入坑指南与角色档案都按照由浅到深的顺序整理，新朋友可以先从指南开始阅读，再选择感兴趣的角色档案对照看。绅游说福瑞娘欢迎带着具体问题来交流的人，也接受暂时只想安静浏览的读者。</p>
+        </details>
+        <details>
+          <summary>如何提交自己的福瑞娘角色设定？</summary>
+          <p>先确认设定属于你本人，或已取得原作者的明确授权。然后通过页面底部的投稿入口提交文字说明与至少两张关键视图。绅游说福瑞娘的整理组会在一周内回复，确认信息无误后才会收录到角色图鉴中。</p>
+        </details>
+        <details>
+          <summary>引用他人的福瑞娘订单或作品需要注意什么？</summary>
+          <p>务必先取得许可，并在成品中标明创作者与来源。不要擅自修改他人设定的核心特征用于二次传播。如果用于商业场景，需要单独沟通授权范围。绅游说福瑞娘在笔记中提供了引用标注的具体写法示例。</p>
+        </details>
+        <details>
+          <summary>线下活动如何报名？</summary>
+          <p>线下活动信息会提前两周在社区发布，并附带场地说明与人数上限。报名时需要填写一份简短的参与意向，说明你希望参与的角色或环节。组织者会在活动前一天发送确认通知，未收到确认的朋友可先等待下一场。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">加入绅游说福瑞娘</h2>
+          <p>如果你也有想被认真对待的福瑞娘设定，或者你愿意花时间整理与记录，这里为你留了位置。加入之前，请先读完《绅游公约》。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="joinBtn" type="button">提交加入申请</button>
+            <a class="btn btn-ghost" href="#characters">先看看角色图鉴</a>
+          </div>
+        </div>
+        <ul class="cta-list">
+          <li>尊重每一个角色设定与创作者本人</li>
+          <li>提问前先说清背景与目的</li>
+          <li>未经确认不引用、不传播他人作品</li>
+          <li>对不确定的信息保持坦白</li>
+          <li>在交流中给彼此留出空间</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>绅游说福瑞娘</h3>
+      <p>专注福瑞娘文化观察与绅游交流的社区。我们整理角色档案、汇编绅游笔记、协调小型线下活动，让福瑞娘文化的细节得以被长期保存。</p>
+    </div>
+    <div>
+      <h3>社区栏目</h3>
+      <ul>
+        <li><a href="#about">关于社区</a></li>
+        <li><a href="#characters">角色图鉴</a></li>
+        <li><a href="#stories">绅游笔记</a></li>
+        <li><a href="#guide">入坑指南</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与方式</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入申请</a></li>
+        <li><a href="#stories">投稿说明</a></li>
+        <li><a href="#guide">新手阅读</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>邮箱：hello@shenyoushufuruiniang.example</li>
+        <li>联络时间：每周二、周五 20:00–22:00</li>
+        <li>地点：线上社区 + 不定期小型聚会</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 绅游说福瑞娘 · 保留所有权利</span>
+    <span>页面整理更新于 2026-12-03</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">欢迎向绅游说福瑞娘投稿福瑞娘角色设定或绅游笔记。请准备：角色名称、核心特征说明、至少两张关键视图、以及授权确认。整理组会在一周内回复。</p>
+    <div class="modal-actions">
+      <button class="chip-btn" id="modalCancel" type="button">稍后再说</button>
+      <button class="btn btn-primary" id="modalConfirm" type="button" style="background:var(--brand);color:#fff">已了解，去填写</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(toastTimer){ clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos){ current = sec.id; }
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){
+        a.setAttribute('aria-current','true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* ---------- like / save / copy ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-likes'), 10) || parseInt(span.textContent, 10);
+      var liked = likeBtn.classList.toggle('is-liked');
+      if(liked){
+        span.textContent = base + 1;
+        showToast('已点赞，感谢你的认可');
+      } else {
+        span.textContent = base;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制');
+        });
+      } else {
+        showToast('已复制：' + text);
+      }
+      return;
+    }
+  });
+
+  /* ---------- character filter (tabs) ---------- */
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match){ visible++; }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.filter-btn');
+    if(!btn){ return; }
+    Array.prototype.slice.call(filterBar.querySelectorAll('.filter-btn')).forEach(function(b){
+      b.classList.remove('active');
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    activeFilter = btn.getAttribute('data-filter');
+    applyFilter(activeFilter);
+    /* reset search term highlight */
+    var siteSearch = document.getElementById('siteSearch');
+    if(siteSearch.value.trim() !== ''){ siteSearch.value = ''; }
+  });
+
+  /* ---------- top search: real filtering of character cards ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var siteSearch = document.getElementById('siteSearch');
+  function runSearch(q){
+    q = q.trim().toLowerCase();
+    if(!q){
+      // reset to active tab
+      applyFilter(activeFilter);
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var hay = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var match = hay.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match){ visible++; }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    if(visible === 0){
+      showToast('未找到匹配的福瑞娘角色');
+    } else {
+      showToast('找到 ' + visible + ' 个相关福瑞娘角色');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(siteSearch.value);
+    document.getElementById('characters').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  siteSearch.addEventListener('input', function(){
+    if(siteSearch.value.trim() === ''){ applyFilter(activeFilter); }
+  });
+
+  /* ---------- note search ---------- */
+  var noteSearchForm = document.getElementById('noteSearchForm');
+  var noteSearch = document.getElementById('noteSearch');
+  var noteReset = document.getElementById('noteReset');
+  var noteCount = document.getElementById('noteCount');
+  var articleList = document.getElementById('articleList');
+  var articleEmpty = document.getElementById('articleEmpty');
+  var articles = Array.prototype.slice.call(articleList.querySelectorAll('.article'));
+
+  function filterNotes(q){
+    q = q.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(item){
+      var hay = ((item.getAttribute('data-keywords') || '') + ' ' + item.textContent).toLowerCase();
+      var match = !q || hay.indexOf(q) > -1;
+      item.style.display = match ? '' : 'none';
+      if(match){ visible++; }
+    });
+    articleEmpty.classList.toggle('show', visible === 0);
+    noteCount.textContent = q
+      ? '匹配“' + q + '”的笔记共 ' + visible + ' 篇。'
+      : '当前显示全部 ' + articles.length + ' 篇笔记。';
+  }
+  noteSearchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    filterNotes(noteSearch.value);
+    showToast('笔记筛选完成');
+  });
+  noteSearch.addEventListener('input', function(){ filterNotes(noteSearch.value); });
+  noteReset.addEventListener('click', function(){
+    noteSearch.value = '';
+    filterNotes('');
+    showToast('已重置筛选');
+  });
+
+  /* ---------- modal ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalConfirm = document.getElementById('modalConfirm');
+  function openModal(title, body, confirmText){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalConfirm.textContent = confirmText || '知道了';
+    modalMask.classList.add('show');
+    modalConfirm.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){ closeModal(); }
+  });
+  modalConfirm.addEventListener('click', function(){
+    closeModal();
+    showToast('投稿入口已为你打开');
+  });
+
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('加入绅游说福瑞娘', '请先阅读《绅游公约》，然后留下你的称呼、关注方向与希望参与的方式。整理组会通过邮件回复后续安排。', '提交申请');
+  });
+  document.getElementById('guideCta').addEventListener('click', function(){
+    openModal('投稿说明', '投稿需要包含：角色名称、核心特征说明、至少两张关键视图，以及原作者或本人的授权确认。绅游说福瑞娘整理组会在一周内给出回复。', '已了解');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- FAQ: only one open at a time ---------- */
+  var details = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  details.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        details.forEach(function(other){
+          if(other !== d && other.open){ other.open = false; }
+        });
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
